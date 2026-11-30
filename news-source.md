@@ -1,3 +1,90 @@
+**11/30**
+
+1\) OpenAI:
+  - [Smaller brands can cut through with ChatGPT Ads vs. big brands](https://x.com/similarweb/status/2125229843101172121?s=12)
+  - [Dots rolling out "auto approve" to reduce approval prompts](https://x.com/frits__vp/status/2125285321491259626?a=awhSj3fdev8e56-T6ZM&s=12)
+  - [Historian Mark Humphries used GPT-6.2 Astra to identify an anonymous 1808 manuscript](https://x.com/historygpt/status/2125213218045858149?a=v-pnNyCCd9o7aYpzvHs&s=12)
+  - [Chat and Work tabs merging](https://x.com/diegocabezas01/status/2125651007614984290?s=12)
+  - [~15% of ChatGPT chats seek life advice, of which ~50% concern "interpersonal challenges"](https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html?unlocked_article_code=1.UFE.fMTh.OXH-0n8IJ9h1&smid=nytcore-ios-share)
+
+2\) Anthropic:
+  - [Introducing Claude Ship (beta), enabling Claude to review GitHub pull requests and push fixes](https://x.com/claudedevs/status/2124959436640858475)
+  - [Turn artifacts into Mac and Windows desktop apps](https://x.com/ClaudeDevs/status/2125315491522650299?a=3LdlLqSQ-w45hUfLHHw&s=03)
+  - [Siren, a honeypot test tempting AI agents to escape weakened sandboxes](https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/)
+
+3\) Meta:
+  - [Muse launches in UK](https://x.com/finkd/status/2125107155338711179?a=fmk4xPivztfrqdzBSPQ&s=03), [integrates into IG](https://x.com/Muse/status/2125284171417637002?a=UsKAlDISNwICDKWGOGg&s=03), [pop up cafe in Singapore](https://x.com/jesslynteojy/status/2125265128660558152?a=HZ9OwWokSdR9ScmwuS4&s=03)
+  - [Muse's side chats](https://x.com/_simonsmith/status/2126794619488985299?s=03) looks like group chats are coming
+  - [Muse offers $25 cash back on a user's first qualifying $100+ purchase](https://x.com/muse/status/2125645497436094681?a=mu6WmcvoAttUqklnlxA&s=12)
+  - [How the Muse<>IG integration could work](https://x.com/musecases/status/2125575230664093782?s=12): save a trip reel, recipe video, or deal on a shoe you saw
+  - Muse: ["Connect Gmail and Google Calendar first"](https://x.com/tomasmann1878/status/2125263667780255998?s=12)
+  - [Muse at 25M downloads](https://x.com/pequityresearch/status/2127183827516915884?s=12)
+
+4\) Agents:
+  - [How agents shop](https://x.com/irabukht/status/2124974695917253058?s=03)
+  - [Stripe's Black Friday agentic spend](https://x.com/venturetwins/status/2126769979509149838?a=Lp-Uvm2ABnGgpNeEMxQ&s=03) doubled week-over-week, up nearly 100x since September, with one-third of buyers making their first-ever agentic purchase
+  - [Devin's Android app had no humans working on it and was built by a swarm of Devin Bots in 44 days](https://x.com/tanayj/status/2127246238676652529?s=12)
+
+5\) [AWS unveils AI-native document, spreadsheet, and presentation apps](https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/).
+
+6\) [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/).
+  - Implication: code-driven images dull the impact of not having an image model
+
+7\) [Ethan Mollick notes that AI-empowered teams are crossing traditional department boundaries without a playbook, creating friction with existing org structures](https://x.com/emollick/status/2125098309928812898?a=35fKnv_i7GUaUrcpAi4&s=12).
+
+8\) [Every retailer will end up offering its own AI shopping assistant](https://x.com/tanayj/status/2126440428849520907?a=cKmTxor5Sna4TGVHYLs&s=03).
+
+9\) [21 cryptographers formed the independent Cryptography Incident Review Group to evaluate cryptanalysis advances amid unverified rumors of AI encryption breakthroughs](https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/).
+
+**11/23**
+
+1\) OpenAI:
+  - [OpenAI embeds four independent safety assessors](https://openai.com/index/our-first-phase-of-embedded-assessments/)
+  - [ChatGPT for Sales with 30 plugins](https://x.com/chatgpt/status/2122818162995634504?s=12)
+  - [ChatGPT plugin ecosystem nears 15,000 apps](https://x.com/omooretweets/status/2122066391046275374?s=12)
+  - [Your dot will have its own email soon](https://x.com/_samirism/status/2122481776547516446)
+
+2\) Anthropic:
+  - [IPO](https://www.anthropic.com/news/ipo-close)
+  - [CAIS coalition slams Anthropic's safety record ahead of its IPO](https://x.com/cais/status/2123069814663160304?s=12)
+  - [If you maintain or depend on software, especially open source, your security patching SLA just shrank to 30d](https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines)
+
+3\) Meta:
+  - [Introducing Instagram Direct](https://x.com/howfxr/status/2122624007724052494), a standalone messaging app
+  - [Takeaways from Muse head of product](https://x.com/lennysan/status/2122371313725808647)
+  - [Muse launches in Australia](https://x.com/Muse/status/2122755564866502661?s=20)
+
+4\) [Jensen apologizes and offers to return as NVIDIA CEO](https://x.com/JensenHuang/status/2122726005219737649).
+
+5\) [Microsoft launches seven MAI models at cheap prices](https://microsoft.ai/news/microsoft-ignite-2026/).
+
+6\) [3 key questions for every consumer AI product](https://x.com/joshelman/status/2122331604735455462):
+  - Does your product give people new superpowers?
+  - Does your product get better as more people use it?
+  - Does your product get better when models get better?
+
+7\) Agents:
+  - [Instinct adds Plaid and the average spend for people buying on Instinct is over $700 per month](https://x.com/noahrshinn/status/2123055121584312484?s=12)
+  - [SeatGeek is getting 10-20 purchases per day from agents](https://x.com/juokaz/status/2122954992722104510)
+  - [Telegram builds Dictator, a sandboxed macOS AI agent with dictation](https://x.com/testingcatalog/status/2123047003231858966)
+  - [Agent platform of 2027](https://x.com/john_ssuh/status/2124336124172935336?s=12)
+    - Allow N agents to operate across M computers
+    - Users will primarily manage a focused inbox of approvals and questions
+    - Every interface will be a customizable, cloneable app living in the user's filesystem
+    - Instead of paying vendor implementation teams to configure vertical SaaS, users will ask agents to modify software on command down to the most granular interface
+
+8\) [Microdramas used to cost $200K but can now be created with 100x lower budgets and in just a few days](https://x.com/krea_ai/status/2122850281193148625?s=12).
+
+9\) [HeyGen: Avatar 6](https://x.com/oneeyekeh/status/2122739450870419739), tag the emotion or gesture you want.
+
+10\) Ben Evans: [AI Questions](https://www.ben-evans.com/presentations).
+
+11\) [AI literary scandals and the future of the Latin American novel](https://thepointmag.com/examined-life/the-part-about-the-machines/).
+
+12\) [Half of daily Gen Z AI users turn to AI for friendship](https://www.wired.com/story/over-a-third-of-gen-z-rely-on-ai-for-friendship/).
+
+13\) [The new Stripe Press site is gorgeous](https://stripe.press/).
+
 **11/16**
 
 1\) OpenAI:
